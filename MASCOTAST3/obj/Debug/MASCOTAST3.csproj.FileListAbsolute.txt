@@ -1,0 +1,8 @@
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\bin\Debug\MASCOTAST3.exe.config
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\bin\Debug\MASCOTAST3.exe
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\bin\Debug\MASCOTAST3.pdb
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\obj\Debug\MASCOTAST3.csproj.AssemblyReference.cache
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\obj\Debug\MASCOTAST3.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\obj\Debug\MASCOTAST3.exe
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\obj\Debug\MASCOTAST3.pdb
+C:\Users\UCLAB830\source\repos\MASCOTAST3\MASCOTAST3\obj\Debug\MASCOTAST3.exe.config
